@@ -1,0 +1,16 @@
+[package]
+name = "SimpleERC20-likeToken"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0xdcb4e3198a4f22deeb1d2ff0c074ff66b232621a307df3f9bf2a3d8328e10336"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
